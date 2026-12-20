@@ -21,14 +21,14 @@ jobs:
 
     steps:
       - name: Checkout main
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
 
-      - name: Set up Python 3.9
-        uses: actions/setup-python@v5
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.9"
+          python-version: "3.12"
           cache: "pip"
 
       - name: Install dependencies
@@ -46,7 +46,7 @@ jobs:
           test -f outputs/feed.xml && echo "feed.xml generated" || (echo "feed.xml missing" && exit 1)
 
       - name: Upload generated feed.xml as artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: feed-xml
           path: outputs/feed.xml
@@ -54,13 +54,13 @@ jobs:
           retention-days: 3
 
       - name: Checkout gh-pages branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: gh-pages
           # fetch-depth: 0  # uncomment if you need history
 
       - name: Download feed.xml artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: feed-xml
           path: .
