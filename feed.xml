@@ -1,5 +1,420 @@
 <?xml version='1.0' encoding='utf-8'?>
-<feed xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://www.youtube.com/xml/schemas/2015" xmlns:ns2="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom"><title>Top 100 Recent YouTube Channel Videos</title><id>merged:youtube:subscriptions</id><updated>2026-12-30T18:59:52Z</updated><ns0:entry>
+<feed xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://www.youtube.com/xml/schemas/2015" xmlns:ns2="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom"><title>Top 100 Recent YouTube Channel Videos</title><id>merged:youtube:subscriptions</id><updated>2026-12-31T00:24:21Z</updated><ns0:entry>
+  <ns0:id>yt:video:k5JNJAZZqLo</ns0:id>
+  <ns1:videoId>k5JNJAZZqLo</ns1:videoId>
+  <ns1:channelId>UCvNxfitQbWkmLuCd44UfrYQ</ns1:channelId>
+  <ns0:title>[李永乐老师]李永乐对话易中天：AI时代的教与学</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=k5JNJAZZqLo" />
+  <ns0:author>
+   <ns0:name>李永乐老师</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCvNxfitQbWkmLuCd44UfrYQ</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-31T00:16:19+00:00</ns0:published>
+  <ns0:updated>2026-12-31T00:21:08+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>李永乐对话易中天：AI时代的教与学</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/k5JNJAZZqLo?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i4.ytimg.com/vi/k5JNJAZZqLo/hqdefault.jpg" width="480" height="360" />
+   <ns2:description>好奇心，是 AI 时代教与学的新起点。AI 帮我们找到答案，人决定什么值得追问。答案会过时，但问题一直年轻。在厦门，李永乐和易中天老师一起谈谈：当 AI 走进课堂，教与学会有哪些新的可能？用豆包工作又如何为探索和学习带来新启发。</ns2:description>
+   <ns2:community>
+    <ns2:starRating count="4" average="5.00" min="1" max="5" />
+    <ns2:statistics views="32" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
+  <ns0:id>yt:video:gY9F6DjABug</ns0:id>
+  <ns1:videoId>gY9F6DjABug</ns1:videoId>
+  <ns1:channelId>UCHD_w7sDe-qMl98OfL0jN_w</ns1:channelId>
+  <ns0:title>[杨山羊goat]奇葩校园015~这就叫活学活用 #搞笑  #沙雕剧情</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/shorts/gY9F6DjABug" />
+  <ns0:author>
+   <ns0:name>杨山羊goat</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCHD_w7sDe-qMl98OfL0jN_w</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-30T23:24:26+00:00</ns0:published>
+  <ns0:updated>2026-12-30T23:28:37+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>奇葩校园015~这就叫活学活用 #搞笑  #沙雕剧情</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/gY9F6DjABug?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i4.ytimg.com/vi/gY9F6DjABug/hqdefault.jpg" width="480" height="360" />
+   <ns2:description />
+   <ns2:community>
+    <ns2:starRating count="5" average="5.00" min="1" max="5" />
+    <ns2:statistics views="264" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
+  <ns0:id>yt:video:jL8TOX4IxLQ</ns0:id>
+  <ns1:videoId>jL8TOX4IxLQ</ns1:videoId>
+  <ns1:channelId>UCXZCJLdBC09xxGZ6gcdrc6A</ns1:channelId>
+  <ns0:title>[OpenAI]Preview iOS apps in Codex Cloud</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=jL8TOX4IxLQ" />
+  <ns0:author>
+   <ns0:name>OpenAI</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-30T22:48:47+00:00</ns0:published>
+  <ns0:updated>2026-12-30T22:48:48+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>Preview iOS apps in Codex Cloud</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/jL8TOX4IxLQ?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i3.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg" width="480" height="360" />
+   <ns2:description>You can now prototype and preview iPhone apps from your iPhone. 
+
+On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required.
+
+Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building.</ns2:description>
+   <ns2:community>
+    <ns2:starRating count="216" average="5.00" min="1" max="5" />
+    <ns2:statistics views="3296" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
+  <ns0:id>yt:video:V05m0o1MNaE</ns0:id>
+  <ns1:videoId>V05m0o1MNaE</ns1:videoId>
+  <ns1:channelId>UCUXi5mmqbvIithAs9AaxEtw</ns1:channelId>
+  <ns0:title>[柏格醫生中文 健康知識]頭暈的最佳自然療法,柏格醫生 Dr Berg</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=V05m0o1MNaE" />
+  <ns0:author>
+   <ns0:name>柏格醫生中文 健康知識</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-30T22:45:21+00:00</ns0:published>
+  <ns0:updated>2026-12-30T22:45:22+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>頭暈的最佳自然療法,柏格醫生 Dr Berg</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/V05m0o1MNaE?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i3.ytimg.com/vi/V05m0o1MNaE/hqdefault.jpg" width="480" height="360" />
+   <ns2:description>🌹🌹柏格醫生全球4,500萬粉絲.
+歡迎加入中文會員：（會員福利：更直接溝通、更多文件下載！）https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw/join
+( 小心假貨多！官網購最安心!!)
+🌹Ｄr Berg 亞洲  小編諮詢 官耐：https://lin.ee/FSgW71d
+🌹Dr Berg 亞洲購物網: https://www.drberg.asia
+🌹台灣 小編諮詢 官耐LINE : https://page.line.me/keto168
+🌹台灣 柏格醫生商店: https://ketogoods.com.tw
+
+
+鈣可能導致眩暈，以下是 頭暈的最佳自然療法！
+時間標示：
+0:00 簡介：什麼是眩暈？
+0:20 眩暈原因
+2:00 眩暈最佳自然療法
+2:31 分享您的成功故事！
+
+柏格醫生 dr berg 談：眩暈的最佳自然療法。
+
+什麼是眩暈？眩暈是某些頭部動作幾秒後出現的頭暈，感覺天旋地轉、失去平衡，頗具破壞性。
+
+眩暈原因之1是鼻竇出現某黏液，另1原因是內耳鈣沉積。
+
+有4線索顯示，鈣沉積導致眩暈：
+1.鈣太多－常用的眩暈藥(flunarizine)是鈣阻斷劑，會阻斷鈣。服用此藥後，若你情況好轉，則表示你的眩暈與鈣太多有關。
+
+2.維生素D不足－新研究顯示，D太少可能導致眩暈。D與鈣代謝和調節有關。D對促進免疫系統的正常功能也很重要，可能減少鼻竇充血。
+
+3.維生素K2太少 - K2有助把錯誤部位的鈣，移入骨骼中。
+
+眩暈最佳自然療法：每天隨餐吃1萬單位D3，同時吃100微克K2，建議吃MK7版本的K2。
+
+DATA: 
+https://n.neurology.org/content/95/9/e1117
+
+
+
+柏格醫生中文 健康知識：
+生酮飲食入門（中文）：https://youtu.be/VVZQIMKUWvU
+第2步,吃的內容（中文）：https://youtu.be/Nd1RNTymyvM
+斷食的方法（中文）:  https://youtu.be/VVZQIMKUWvU
+斷食的體內變化(中文) :  https://youtu.be/SlzBMJvtGHo
+柏格醫生臉書(中文): https://www.facebook.com/柏格醫生中文-健康知識-101906848408734/
+
+艾瑞克柏格(Dr Eric Berg)醫生介紹：
+56歲，脊椎醫生， 他是弗吉尼亞州、加利福尼亞州和路易斯安那州的3州脊椎科醫生，￼執照一直維持有效。他是全球知名的健康生酮飲食和斷食專家，也是《新體型指南》和KB Publishing出版書作者。
+他曾在霍華德大學（Howard University）擔任兼職教授，教授學生營養學。 近年忙碌於媒體教育，他無暇親自看病人￼。
+
+英文柏格醫生社群媒體:
+Facebook:  https://bit.ly/FB-DrBerg
+Instagram:  https://bit.ly/IG-DrBerg
+Anchor:  https://bit.ly/Anchor-DrBerg
+TikTok:  https://bit.ly/TikTok-DrBerg
+Anchor:  https://bit.ly/Anchor-DrBerg
+英文柏格醫生網店DR. BERG'S SHOP: http://shop.drberg.com/
+ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
+
+免責聲明：￼
+柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
+#頭暈 #柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝</ns2:description>
+   <ns2:community>
+    <ns2:starRating count="7" average="5.00" min="1" max="5" />
+    <ns2:statistics views="90" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
+  <ns0:id>yt:video:GRKEP09xyAQ</ns0:id>
+  <ns1:videoId>GRKEP09xyAQ</ns1:videoId>
+  <ns1:channelId>UCUXi5mmqbvIithAs9AaxEtw</ns1:channelId>
+  <ns0:title>[柏格醫生中文 健康知識]消除過敏3種營養素、不吃高組織胺5種食物,自然療法,柏格醫生 Dr Berg</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=GRKEP09xyAQ" />
+  <ns0:author>
+   <ns0:name>柏格醫生中文 健康知識</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-30T22:30:31+00:00</ns0:published>
+  <ns0:updated>2026-12-30T22:49:43+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>消除過敏3種營養素、不吃高組織胺5種食物,自然療法,柏格醫生 Dr Berg</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/GRKEP09xyAQ?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i4.ytimg.com/vi/GRKEP09xyAQ/hqdefault.jpg" width="480" height="360" />
+   <ns2:description>🌹🌹柏格醫生全球4,500萬粉絲.
+歡迎加入中文會員：（會員福利：更直接溝通、更多文件下載！）https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw/join
+( 小心假貨多！官網購最安心!!)
+🌹Ｄr Berg 亞洲  小編諮詢 官耐：https://lin.ee/FSgW71d
+🌹Dr Berg 亞洲購物網: https://www.drberg.asia
+🌹台灣 小編諮詢 官耐LINE : https://page.line.me/keto168
+🌹台灣 柏格醫生商店: https://ketogoods.com.tw
+
+除過敏、減少組織胺的最佳自然療法。
+0:00 簡介：組織胺解釋
+0:10 什麼是組織胺？
+0:17 組織胺症狀
+0:30 了解組織胺
+2:02 天然抗組織胺療法
+3:20 富含組織胺的食物
+4:10 了解更多關於如何去除黏液的訊息！
+
+柏格醫生dr berg談消除過敏的組織胺的自然療法。
+
+什麼是組織胺？它是在遇到過敏物、受傷或感染時，所產生的物質。很不幸，組織胺也出現在食品供應，不知不覺就吃進組織胺，加重病情。
+
+組織胺有6症狀：
+1.黏液
+2.打噴嚏
+3.流鼻涕
+4.流眼水
+5.眼睛發紅
+6.眼睛癢
+
+某些器官，例如肝、腎，含助分解組織胺的酶。 
+保健肝、腎，有助清除組織胺，非常重要。
+
+消除組織胺的最佳3療法：
+1.草飼牛腎萃取物
+2.草飼牛肝萃取物
+3.奶薊(Milk thistle)
+
+不要吃高組織胺5食物：
+1.發酵酒精類
+2.發酵乳製品
+3.發酵蔬菜
+4.其他發酵製品(麵包、醋，包括蘋果醋、醃肉)
+5.燻肉、燻魚、貝類、菠菜，甚至巧克力
+
+DATA: 
+https://pubmed.ncbi.nlm.nih.gov/50765/
+https://www.researchgate.net/publication/24406807_Silibinin_Attenuates_Mast_Cell-Mediated_Anaphylaxis-Like_Reactions
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3586829/
+
+
+
+
+柏格醫生中文 健康知識：
+生酮飲食入門（中文）：https://youtu.be/VVZQIMKUWvU
+第2步,吃的內容（中文）：https://youtu.be/Nd1RNTymyvM
+斷食的方法（中文）:  https://youtu.be/VVZQIMKUWvU
+斷食的體內變化(中文) :  https://youtu.be/SlzBMJvtGHo
+柏格醫生臉書(中文): https://www.facebook.com/柏格醫生中文-健康知識-101906848408734/
+
+艾瑞克柏格(Dr Eric Berg)醫生介紹：
+56歲，脊椎醫生， 他是弗吉尼亞州、加利福尼亞州和路易斯安那州的3州脊椎科醫生，￼執照一直維持有效。他是全球知名的健康生酮飲食和斷食專家，也是《新體型指南》和KB Publishing出版書作者。
+他曾在霍華德大學（Howard University）擔任兼職教授，教授學生營養學。 近年忙碌於媒體教育，他無暇親自看病人￼。
+
+英文柏格醫生社群媒體:
+Facebook:  https://bit.ly/FB-DrBerg
+Instagram:  https://bit.ly/IG-DrBerg
+Anchor:  https://bit.ly/Anchor-DrBerg
+TikTok:  https://bit.ly/TikTok-DrBerg
+Anchor:  https://bit.ly/Anchor-DrBerg
+英文柏格醫生網店DR. BERG'S SHOP: http://shop.drberg.com/
+ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
+
+免責聲明：￼
+柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
+#過敏 #組織胺 #柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝</ns2:description>
+   <ns2:community>
+    <ns2:starRating count="35" average="5.00" min="1" max="5" />
+    <ns2:statistics views="298" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
+  <ns0:id>yt:video:6AjiwjYnM0Y</ns0:id>
+  <ns1:videoId>6AjiwjYnM0Y</ns1:videoId>
+  <ns1:channelId>UCUXi5mmqbvIithAs9AaxEtw</ns1:channelId>
+  <ns0:title>[柏格醫生中文 健康知識]德式酸菜和韓式泡菜，哪一種更好？高維生素C,抗氧化,提升免疫力,柏格醫生 Dr Berg</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=6AjiwjYnM0Y" />
+  <ns0:author>
+   <ns0:name>柏格醫生中文 健康知識</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-30T22:15:39+00:00</ns0:published>
+  <ns0:updated>2026-12-30T23:25:54+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>德式酸菜和韓式泡菜，哪一種更好？高維生素C,抗氧化,提升免疫力,柏格醫生 Dr Berg</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/6AjiwjYnM0Y?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i3.ytimg.com/vi/6AjiwjYnM0Y/hqdefault.jpg" width="480" height="360" />
+   <ns2:description>🌹🌹柏格醫生全球4,500萬粉絲.
+歡迎加入中文會員：（會員福利：更直接溝通、更多文件下載！）https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw/join
+( 小心假貨多！官網購最安心!!)
+🌹Ｄr Berg 亞洲  小編諮詢 官耐：https://lin.ee/FSgW71d
+🌹Dr Berg 亞洲購物網: https://www.drberg.asia
+🌹台灣 小編諮詢 官耐LINE : https://page.line.me/keto168
+🌹台灣 柏格醫生商店: https://ketogoods.com.tw
+
+
+柏格醫生 dr berg 比較德式酸菜和韓式泡菜的健康益處。 
+
+時間標示：
+0:00 酸菜與泡菜
+0:13 泡菜的健康益處 
+0:30 酸菜的​​好處和腸道健康 
+1:19 更多泡菜訊息
+3:01 發酵高麗菜和腸道健康
+4:17 泡菜比酸菜更健康嗎？
+5:11 酸菜與泡菜那一種更能減肥
+ 
+韓式泡菜和德式酸菜是兩種極佳的益生菌食品。
+
+韓式泡菜，由大白菜、蘿蔔、大蒜、辣椒、生薑和鹽製成。
+由於含有較多的蔬菜，因此含有較多的植物營養素、好菌。 
+ 
+韓式泡菜有一種德式酸菜中沒有的獨特益菌，可以抑制李斯特菌(Listeria)、真菌、酵母和黴菌。
+
+德式酸菜 -- 由高麗菜製成。含有更多的短乳桿菌 (L. brevis)，有益腸道和免疫系統。
+德式酸菜和韓式泡菜都會產生細菌素，是天然抗生素。 
+
+德式酸菜和韓式泡菜，都是十字花科蔬菜，具有以下有益特性：
+1. 富含植物營養素 (phytonutrients)
+2. 富含穀胱甘肽 (glutathione)
+3. 含有助於長壽的花青素 (anthocyanins)
+4. 維生素U(預防潰瘍的化合物)的來源 
+5. 含有麩醯胺酸 (glutamine)，對腸漏症非常有益 
+
+韓式泡菜不僅含有更豐富的菌種，還含有：
+1.發酵大蒜，具有強大的抗菌、抗氧化和消炎作用，提升免疫力。 
+
+2.生薑的化合物，發酵時會轉化為其他幾種消炎分子。生薑有益消化，可以有效治療噁心。 
+3.辣椒的化合物，發酵後也會增強，對疼痛、發炎、循環、新陳代謝和減肥有益。 
+
+韓式泡菜更適合減肥，改善血糖、胰島素阻抗、含更多維生素C。 
+
+多吃生的酸菜或泡菜以獲得最大的好處！
+
+
+柏格醫生中文 健康知識：
+生酮飲食入門（中文）：https://youtu.be/VVZQIMKUWvU
+第2步,吃的內容（中文）：https://youtu.be/Nd1RNTymyvM
+斷食的方法（中文）:  https://youtu.be/VVZQIMKUWvU
+斷食的體內變化(中文) :  https://youtu.be/SlzBMJvtGHo
+柏格醫生臉書(中文): https://www.facebook.com/柏格醫生中文-健康知識-101906848408734/
+
+艾瑞克柏格(Dr Eric Berg)醫生介紹：
+他是弗吉尼亞州、加利福尼亞州和路易斯安那州的3州的脊椎科醫生，￼執照一直維持有效。他是全球最知名的健康生酮飲食和斷食專家，也是《新體型指南》和KB Publishing出版書作者。
+他曾在霍華德大學（Howard University）擔任兼職教授，教授學生營養學。 近年忙於媒體教育，他無暇親自看診病人￼。
+
+英文柏格醫生社群媒體:
+Facebook:  https://bit.ly/FB-DrBerg
+Instagram:  https://bit.ly/IG-DrBerg
+Anchor:  https://bit.ly/Anchor-DrBerg
+TikTok:  https://bit.ly/TikTok-DrBerg
+Anchor:  https://bit.ly/Anchor-DrBerg
+https://drbrg.co/DrBerg-Spotify
+英文柏格醫生網店DR. BERG'S SHOP: http://shop.drberg.com/
+ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
+
+免責聲明：￼
+柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
+#柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝 #dr berg</ns2:description>
+   <ns2:community>
+    <ns2:starRating count="38" average="5.00" min="1" max="5" />
+    <ns2:statistics views="509" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
+  <ns0:id>yt:video:f_Pvpo7rqv0</ns0:id>
+  <ns1:videoId>f_Pvpo7rqv0</ns1:videoId>
+  <ns1:channelId>UCUXi5mmqbvIithAs9AaxEtw</ns1:channelId>
+  <ns0:title>[柏格醫生中文 健康知識]不餓但虛弱,疲倦,遲鈍？身體產生酮？生酮飲食加斷食,補充營養,柏格醫生(Dr Berg)</ns0:title>
+  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=f_Pvpo7rqv0" />
+  <ns0:author>
+   <ns0:name>柏格醫生中文 健康知識</ns0:name>
+   <ns0:uri>https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw</ns0:uri>
+  </ns0:author>
+  <ns0:published>2026-12-30T22:00:11+00:00</ns0:published>
+  <ns0:updated>2026-12-30T22:24:14+00:00</ns0:updated>
+  <ns2:group>
+   <ns2:title>不餓但虛弱,疲倦,遲鈍？身體產生酮？生酮飲食加斷食,補充營養,柏格醫生(Dr Berg)</ns2:title>
+   <ns2:content url="https://www.youtube.com/v/f_Pvpo7rqv0?version=3" type="application/x-shockwave-flash" width="640" height="390" />
+   <ns2:thumbnail url="https://i3.ytimg.com/vi/f_Pvpo7rqv0/hqdefault.jpg" width="480" height="360" />
+   <ns2:description>🌹🌹柏格醫生全球4,500萬粉絲.
+歡迎加入中文會員：（會員福利：更直接溝通、更多文件下載！）https://www.youtube.com/channel/UCUXi5mmqbvIithAs9AaxEtw/join
+( 小心假貨多！官網購最安心!!)
+🌹Ｄr Berg 亞洲  小編諮詢 官耐：https://lin.ee/FSgW71d
+🌹Dr Berg 亞洲購物網: https://www.drberg.asia
+🌹台灣 小編諮詢 官耐LINE : https://page.line.me/keto168
+🌹台灣 柏格醫生商店: https://ketogoods.com.tw
+
+在生酮時，感覺不餓，但你仍然感到虛弱？柏格醫生(Dr Berg)這影片是給你的。
+
+如果你正在生酮時，飢餓感消失是最好的指標之一。
+但同時， 生酮中，你不應該虛弱或疲勞。
+如果你在生酮時感到虛弱，則可能是營養缺乏。
+
+處理生酮飲食期間能量不足或虛弱：
+
+1. 肌肉無力——缺乏維生素E或鈉
+維他命E缺乏的人：
+食用：種子，堅果，綠葉蔬菜，或 吃維生素E複合補充劑。
+對於低鈉：至少每天 補充1茶匙的海鹽。
+
+2.腦遲鈍——胰島素阻抗
+食用：MCT油和維生素D
+
+3.疲勞——缺乏維生素B1、維生素B5或鉀
+食用：營養酵母，鉀和鎂（電解質和蔬菜）。
+
+如 身體沒有產生酮 ，但沒有食慾怎麼辦？可能是以下原因：
+
+1. 缺乏鎂 Magnesium
+2. 缺乏B12
+3. 缺鐵
+4. 缺乏維生素D
+5. 感染發炎
+
+做簡單的測試，讓你知道是在否生酮中，並可以據此採取行動。
+
+柏格醫生中文 健康知識：
+生酮飲食入門（中文）：https://youtu.be/VVZQIMKUWvU
+第2步,吃的內容（中文）：https://youtu.be/Nd1RNTymyvM
+斷食的方法（中文）:  https://youtu.be/VVZQIMKUWvU
+斷食的體內變化(中文) :  https://youtu.be/SlzBMJvtGHo
+柏格醫生臉書(中文): https://www.facebook.com/柏格醫生中文-健康知識-101906848408734/
+
+艾瑞克柏格(Dr Eric Berg)醫生介紹：
+56歲，脊椎醫生， 他是弗吉尼亞州、加利福尼亞州和路易斯安那州的3州脊椎科醫生，￼執照一直維持有效。他是全球知名的健康生酮飲食和斷食專家，也是《新體型指南》和KB Publishing出版書作者。
+他曾在霍華德大學（Howard University）擔任兼職教授，教授學生營養學。 近年忙碌於媒體教育，他無暇親自看病人￼。
+
+柏格醫生商店： http://www.drberg.com/blog
+聯繫柏格團隊：m.me/DrEricBerg
+關於柏格醫生： http://www.drberg.com/dr-eric-berg/bio
+
+免責聲明：￼
+柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
+#減肥 #胰島素阻抗 #生酮飲食 #斷食 #間歇性斷食 #柏格醫生中文 #柏格醫生 #胰島素 #肝功能 #糖尿病</ns2:description>
+   <ns2:community>
+    <ns2:starRating count="24" average="5.00" min="1" max="5" />
+    <ns2:statistics views="293" />
+   </ns2:community>
+  </ns2:group>
+ </ns0:entry><ns0:entry>
   <ns0:id>yt:video:27Q9pEdXH_A</ns0:id>
   <ns1:videoId>27Q9pEdXH_A</ns1:videoId>
   <ns1:channelId>UCddiUEpeqJcYeBxX1IVBKvQ</ns1:channelId>
@@ -10,7 +425,7 @@
    <ns0:uri>https://www.youtube.com/channel/UCddiUEpeqJcYeBxX1IVBKvQ</ns0:uri>
   </ns0:author>
   <ns0:published>2026-12-30T17:00:12+00:00</ns0:published>
-  <ns0:updated>2026-12-30T17:24:27+00:00</ns0:updated>
+  <ns0:updated>2026-12-30T19:01:35+00:00</ns0:updated>
   <ns2:group>
    <ns2:title>This machine eats plastic and spits out bricks</ns2:title>
    <ns2:content url="https://www.youtube.com/v/27Q9pEdXH_A?version=3" type="application/x-shockwave-flash" width="640" height="390" />
@@ -38,8 +453,8 @@ Subscribe to The Vergecast on YouTube, new episodes on Tuesday and Friday: https
 
 If you buy something from a Verge link, Vox Media may receive a commission without exerting any influence on editorial content. For more information about our ethics policy, visit: https://bit.ly/3ZWTlLs</ns2:description>
    <ns2:community>
-    <ns2:starRating count="48" average="5.00" min="1" max="5" />
-    <ns2:statistics views="700" />
+    <ns2:starRating count="80" average="5.00" min="1" max="5" />
+    <ns2:statistics views="2278" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -87,8 +502,8 @@ True飯  官方FB👉🏽  / truefun2023
 
 #館長 #館長直播 #完整直播</ns2:description>
    <ns2:community>
-    <ns2:starRating count="3373" average="5.00" min="1" max="5" />
-    <ns2:statistics views="170921" />
+    <ns2:starRating count="3538" average="5.00" min="1" max="5" />
+    <ns2:statistics views="179297" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -122,8 +537,8 @@ Outro: Asuka Sakai ft. Lori Fine - Forward Motion [Alpine Racer 3 music]
 
 #overwatch #froggerow</ns2:description>
    <ns2:community>
-    <ns2:starRating count="822" average="5.00" min="1" max="5" />
-    <ns2:statistics views="9235" />
+    <ns2:starRating count="1537" average="5.00" min="1" max="5" />
+    <ns2:statistics views="28064" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -137,7 +552,7 @@ Outro: Asuka Sakai ft. Lori Fine - Forward Motion [Alpine Racer 3 music]
    <ns0:uri>https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug</ns0:uri>
   </ns0:author>
   <ns0:published>2026-12-30T16:00:27+00:00</ns0:published>
-  <ns0:updated>2026-12-30T16:09:17+00:00</ns0:updated>
+  <ns0:updated>2026-12-30T23:52:50+00:00</ns0:updated>
   <ns2:group>
    <ns2:title>I Invented a Philosopher with AI. Critics Loved Him | Andrea Colamedici | TED</ns2:title>
    <ns2:content url="https://www.youtube.com/v/Wm_ty0r23iU?version=3" type="application/x-shockwave-flash" width="640" height="390" />
@@ -166,8 +581,8 @@ TED videos may be used for non-commercial purposes under a Creative Commons Lice
 
 #TED #TEDTalks #AI</ns2:description>
    <ns2:community>
-    <ns2:starRating count="115" average="5.00" min="1" max="5" />
-    <ns2:statistics views="8179" />
+    <ns2:starRating count="177" average="5.00" min="1" max="5" />
+    <ns2:statistics views="28177" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -209,8 +624,8 @@ Subscribe to The Vergecast on YouTube, new episodes on Tuesday and Friday: https
 
 If you buy something from a Verge link, Vox Media may receive a commission without exerting any influence on editorial content. For more information about our ethics policy, visit: https://bit.ly/3ZWTlLs</ns2:description>
    <ns2:community>
-    <ns2:starRating count="12" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1016" />
+    <ns2:starRating count="14" average="5.00" min="1" max="5" />
+    <ns2:statistics views="1768" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -253,8 +668,8 @@ Facebook: https://www.facebook.com/UrAvgConsumer/
 Snapchat: https://www.snapchat.com/p/be55f780-7701-4eb1-8f88-61ebef171af6/3105210037633024
 E-mail: UrAvgConsumer@gmail.com</ns2:description>
    <ns2:community>
-    <ns2:starRating count="203" average="5.00" min="1" max="5" />
-    <ns2:statistics views="12135" />
+    <ns2:starRating count="304" average="5.00" min="1" max="5" />
+    <ns2:statistics views="25898" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -275,8 +690,8 @@ E-mail: UrAvgConsumer@gmail.com</ns2:description>
    <ns2:thumbnail url="https://i1.ytimg.com/vi/8tOqA28m79E/hqdefault.jpg" width="480" height="360" />
    <ns2:description />
    <ns2:community>
-    <ns2:starRating count="1038" average="5.00" min="1" max="5" />
-    <ns2:statistics views="19504" />
+    <ns2:starRating count="1320" average="5.00" min="1" max="5" />
+    <ns2:statistics views="26947" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -290,7 +705,7 @@ E-mail: UrAvgConsumer@gmail.com</ns2:description>
    <ns0:uri>https://www.youtube.com/channel/UCBKDRq35-L8xev4O7ZqBeLg</ns0:uri>
   </ns0:author>
   <ns0:published>2026-12-30T13:03:51+00:00</ns0:published>
-  <ns0:updated>2026-12-30T17:20:28+00:00</ns0:updated>
+  <ns0:updated>2026-12-30T23:37:54+00:00</ns0:updated>
   <ns2:group>
    <ns2:title>谭秦东：为众人抱薪者，冻毙于霜雪！｜王局拍案20261230</ns2:title>
    <ns2:content url="https://www.youtube.com/v/GUNZabKSzPU?version=3" type="application/x-shockwave-flash" width="640" height="390" />
@@ -355,8 +770,8 @@ Patreon 会员加入链接：https://www.patreon.com/join/8734589
 【苹果书店购买链接】 https://books.apple.com/us/book/%E7%8E%8B%E5%BF%97%E5%AE%89%E8%B0%88%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%AC%AC%E4%BA%8C%E5%8D%B7/id6739830450
 【亚马逊电子书购买链接】 https://www.amazon.co.jp/%E7%8E%8B%E5%BF%97%E5%AE%89%E8%B0%88%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%AC%AC%E4%BA%8C%E5%8D%B7-Traditional-Chinese-%E5%BF%97%E5%AE%89-%E7%8E%8B-ebook/dp/B0DRJ8R48M</ns2:description>
    <ns2:community>
-    <ns2:starRating count="7205" average="5.00" min="1" max="5" />
-    <ns2:statistics views="273227" />
+    <ns2:starRating count="9248" average="5.00" min="1" max="5" />
+    <ns2:statistics views="403582" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -377,8 +792,8 @@ Patreon 会员加入链接：https://www.patreon.com/join/8734589
    <ns2:thumbnail url="https://i4.ytimg.com/vi/og0_Pxi_kE0/hqdefault.jpg" width="480" height="360" />
    <ns2:description />
    <ns2:community>
-    <ns2:starRating count="21" average="5.00" min="1" max="5" />
-    <ns2:statistics views="602" />
+    <ns2:starRating count="23" average="5.00" min="1" max="5" />
+    <ns2:statistics views="760" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -409,7 +824,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="5" average="5.00" min="1" max="5" />
-    <ns2:statistics views="37" />
+    <ns2:statistics views="54" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -539,8 +954,8 @@ https://www.youtube.com/channel/UCHNDk7584Q5g7RQCAFj7RFA/join
 #積極情緒 #煩惱 #トニージャン　＃マインドハッカー　＃マインドハック
 #情緒  #情感 #職場  #失眠 #佔有 #煩惱</ns2:description>
    <ns2:community>
-    <ns2:starRating count="710" average="5.00" min="1" max="5" />
-    <ns2:statistics views="11834" />
+    <ns2:starRating count="1061" average="5.00" min="1" max="5" />
+    <ns2:statistics views="18828" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -569,8 +984,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="71" average="5.00" min="1" max="5" />
-    <ns2:statistics views="4157" />
+    <ns2:starRating count="99" average="5.00" min="1" max="5" />
+    <ns2:statistics views="6368" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -604,8 +1019,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="195" average="5.00" min="1" max="5" />
-    <ns2:statistics views="18510" />
+    <ns2:starRating count="232" average="5.00" min="1" max="5" />
+    <ns2:statistics views="25627" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -649,8 +1064,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
 #心河摆渡
 请注意，本视频完全符合YouTube社区准则，没有任何违规行为。</ns2:description>
    <ns2:community>
-    <ns2:starRating count="6" average="5.00" min="1" max="5" />
-    <ns2:statistics views="308" />
+    <ns2:starRating count="7" average="5.00" min="1" max="5" />
+    <ns2:statistics views="373" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -676,8 +1091,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
 公众号：honor22
 感谢大家的支持~~~爱你们</ns2:description>
    <ns2:community>
-    <ns2:starRating count="2556" average="5.00" min="1" max="5" />
-    <ns2:statistics views="61350" />
+    <ns2:starRating count="3053" average="5.00" min="1" max="5" />
+    <ns2:statistics views="80260" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -734,8 +1149,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
 14:12《無限速 Racinfinity》
 結尾</ns2:description>
    <ns2:community>
-    <ns2:starRating count="139" average="5.00" min="1" max="5" />
-    <ns2:statistics views="11443" />
+    <ns2:starRating count="164" average="5.00" min="1" max="5" />
+    <ns2:statistics views="14126" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -766,8 +1181,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="102" average="5.00" min="1" max="5" />
-    <ns2:statistics views="15351" />
+    <ns2:starRating count="116" average="5.00" min="1" max="5" />
+    <ns2:statistics views="19375" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -788,8 +1203,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
    <ns2:thumbnail url="https://i3.ytimg.com/vi/r3BiFTw178A/hqdefault.jpg" width="480" height="360" />
    <ns2:description>13分钟看完阿兰·德龙主演的《独行杀手》。杰夫沉默寡言、独来独往，公寓里只有一只笼中的鸟陪着他。一次暗杀被钢琴师撞见，一份近乎完美的不在场证明，一群紧追不舍的警察，还有随时准备弃子的委托人，把他推向了最后一场追逐。</ns2:description>
    <ns2:community>
-    <ns2:starRating count="2" average="5.00" min="1" max="5" />
-    <ns2:statistics views="308" />
+    <ns2:starRating count="1" average="5.00" min="1" max="5" />
+    <ns2:statistics views="378" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -812,8 +1227,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
 
 #閱讀 #樊登读书</ns2:description>
    <ns2:community>
-    <ns2:starRating count="24" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1611" />
+    <ns2:starRating count="26" average="5.00" min="1" max="5" />
+    <ns2:statistics views="1694" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -873,8 +1288,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
 
 ※貼心提醒：留言請保持禮貌運動、理性討論，違反社群規範或人身攻擊可能會遭檢舉</ns2:description>
    <ns2:community>
-    <ns2:starRating count="16" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1367" />
+    <ns2:starRating count="21" average="5.00" min="1" max="5" />
+    <ns2:statistics views="1625" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -905,7 +1320,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="1" average="5.00" min="1" max="5" />
-    <ns2:statistics views="88" />
+    <ns2:statistics views="116" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -937,7 +1352,7 @@ BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
     <ns2:starRating count="31" average="5.00" min="1" max="5" />
-    <ns2:statistics views="760" />
+    <ns2:statistics views="915" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -969,7 +1384,7 @@ Patreon 会员加入链接：https://www.patreon.com/join/8734589
 【苹果书店购买链接】 https://books.apple.com/us/book/%E7%8E%8B%E5%BF%97%E5%AE%89%E8%B0%88%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%AC%AC%E4%BA%8C%E5%8D%B7/id6739830450
 【亚马逊电子书购买链接】 https://www.amazon.co.jp/%E7%8E%8B%E5%BF%97%E5%AE%89%E8%B0%88%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%AC%AC%E4%BA%8C%E5%8D%B7-Traditional-Chinese-%E5%BF%97%E5%AE%89-%E7%8E%8B-ebook/dp/B0DRJ8R48M</ns2:description>
    <ns2:community>
-    <ns2:starRating count="70" average="5.00" min="1" max="5" />
+    <ns2:starRating count="82" average="5.00" min="1" max="5" />
     <ns2:statistics views="0" />
    </ns2:community>
   </ns2:group>
@@ -1000,8 +1415,8 @@ https://www.youtube.com/@MediaStorm_en
 🛍️ 影视飓风 StormCrew 秋冬新品已上线（T 恤、卫衣、外套和手机配件）
      全球发货，首单9折！→ https://stormcrew.store/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="633" average="5.00" min="1" max="5" />
-    <ns2:statistics views="60799" />
+    <ns2:starRating count="669" average="5.00" min="1" max="5" />
+    <ns2:statistics views="69039" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1033,8 +1448,8 @@ https://www.youtube.com/@MediaStorm_en
 
 #哲學 #短劇 #布迪厄 #消費主義</ns2:description>
    <ns2:community>
-    <ns2:starRating count="31" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1391" />
+    <ns2:starRating count="34" average="5.00" min="1" max="5" />
+    <ns2:statistics views="1660" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1055,8 +1470,8 @@ https://www.youtube.com/@MediaStorm_en
    <ns2:thumbnail url="https://i3.ytimg.com/vi/68uu90hQVo0/hqdefault.jpg" width="480" height="360" />
    <ns2:description />
    <ns2:community>
-    <ns2:starRating count="233" average="5.00" min="1" max="5" />
-    <ns2:statistics views="5251" />
+    <ns2:starRating count="262" average="5.00" min="1" max="5" />
+    <ns2:statistics views="6198" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1085,8 +1500,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="245" average="5.00" min="1" max="5" />
-    <ns2:statistics views="17993" />
+    <ns2:starRating count="264" average="5.00" min="1" max="5" />
+    <ns2:statistics views="23239" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1117,8 +1532,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="89" average="5.00" min="1" max="5" />
-    <ns2:statistics views="3326" />
+    <ns2:starRating count="95" average="5.00" min="1" max="5" />
+    <ns2:statistics views="3790" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1143,8 +1558,8 @@ The ultra-cropped puffer jacket retails for 3,398 yuan in China and is so short 
 
 #SKIMS #TheNorthFace #PufferJacket #Fashion</ns2:description>
    <ns2:community>
-    <ns2:starRating count="5" average="5.00" min="1" max="5" />
-    <ns2:statistics views="901" />
+    <ns2:starRating count="4" average="5.00" min="1" max="5" />
+    <ns2:statistics views="972" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1198,8 +1613,8 @@ https://www.youtube.com/channel/UCD_cg9Tak9SvlPHRsWxUIpA/join
 支付外景、差旅與測試成本
 製作更多有趣、有價值的視頻內容</ns2:description>
    <ns2:community>
-    <ns2:starRating count="210" average="5.00" min="1" max="5" />
-    <ns2:statistics views="36027" />
+    <ns2:starRating count="217" average="5.00" min="1" max="5" />
+    <ns2:statistics views="38884" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1220,8 +1635,8 @@ https://www.youtube.com/channel/UCD_cg9Tak9SvlPHRsWxUIpA/join
    <ns2:thumbnail url="https://i1.ytimg.com/vi/ddIV9JrMbNc/hqdefault.jpg" width="480" height="360" />
    <ns2:description />
    <ns2:community>
-    <ns2:starRating count="171" average="5.00" min="1" max="5" />
-    <ns2:statistics views="7073" />
+    <ns2:starRating count="181" average="5.00" min="1" max="5" />
+    <ns2:statistics views="7605" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1269,8 +1684,8 @@ True飯  官方FB👉🏽  / truefun2023
 
 #館長 #館長直播 #完整直播</ns2:description>
    <ns2:community>
-    <ns2:starRating count="521" average="5.00" min="1" max="5" />
-    <ns2:statistics views="18351" />
+    <ns2:starRating count="543" average="5.00" min="1" max="5" />
+    <ns2:statistics views="19134" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1301,7 +1716,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="0" average="0.00" min="1" max="5" />
-    <ns2:statistics views="108" />
+    <ns2:statistics views="119" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1328,8 +1743,8 @@ Daily attendance topped 15,000 on average during its first three days, twice the
 
 #ShanghaiEdge #ChineseArt #VisitShanghai #shanghaiMuseum</ns2:description>
    <ns2:community>
-    <ns2:starRating count="6" average="5.00" min="1" max="5" />
-    <ns2:statistics views="959" />
+    <ns2:starRating count="5" average="5.00" min="1" max="5" />
+    <ns2:statistics views="962" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1356,8 +1771,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="373" average="5.00" min="1" max="5" />
-    <ns2:statistics views="14173" />
+    <ns2:starRating count="413" average="5.00" min="1" max="5" />
+    <ns2:statistics views="16161" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1371,7 +1786,7 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
    <ns0:uri>https://www.youtube.com/channel/UC8CU5nVhCQIdAGrFFp4loOQ</ns0:uri>
   </ns0:author>
   <ns0:published>2026-12-30T02:13:31+00:00</ns0:published>
-  <ns0:updated>2026-12-30T18:33:45+00:00</ns0:updated>
+  <ns0:updated>2026-12-31T00:09:29+00:00</ns0:updated>
   <ns2:group>
    <ns2:title>Jay Chou 周杰倫【搖滾聖徒 Rock Saint】Official Music Video</ns2:title>
    <ns2:content url="https://www.youtube.com/v/Hp_-moTFvg4?version=3" type="application/x-shockwave-flash" width="640" height="390" />
@@ -1388,8 +1803,8 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
 ℗&amp;© JVR MUSIC INTERNATIONAL LTD. 
 JVR Music Publishing Contact: jvrservice@jvrmusic.com</ns2:description>
    <ns2:community>
-    <ns2:starRating count="8470" average="5.00" min="1" max="5" />
-    <ns2:statistics views="2893118" />
+    <ns2:starRating count="8913" average="5.00" min="1" max="5" />
+    <ns2:statistics views="3181979" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1415,8 +1830,8 @@ JVR Music Publishing Contact: jvrservice@jvrmusic.com</ns2:description>
 公众号：honor22
 感谢大家的支持~~~爱你们</ns2:description>
    <ns2:community>
-    <ns2:starRating count="737" average="5.00" min="1" max="5" />
-    <ns2:statistics views="14019" />
+    <ns2:starRating count="791" average="5.00" min="1" max="5" />
+    <ns2:statistics views="15273" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1446,8 +1861,8 @@ https://lin.ee/VFYRknp
 成為這個頻道的會員並獲得福利：
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
-    <ns2:starRating count="15" average="5.00" min="1" max="5" />
-    <ns2:statistics views="452" />
+    <ns2:starRating count="19" average="5.00" min="1" max="5" />
+    <ns2:statistics views="532" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1499,7 +1914,7 @@ CDT播客：https://cdt.firstory.io
 The copyright of this video belongs to the original creator. China Digital Times has cached a copy of the original work only for archival purposes in order to counter state censorship by the People’s Republic of China.</ns2:description>
    <ns2:community>
     <ns2:starRating count="24" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1222" />
+    <ns2:statistics views="1294" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1629,8 +2044,8 @@ ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 #心臟 #營養 #柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝</ns2:description>
    <ns2:community>
-    <ns2:starRating count="72" average="5.00" min="1" max="5" />
-    <ns2:statistics views="5222" />
+    <ns2:starRating count="76" average="5.00" min="1" max="5" />
+    <ns2:statistics views="5527" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1729,8 +2144,8 @@ ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 #柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝 #dr berg</ns2:description>
    <ns2:community>
-    <ns2:starRating count="178" average="5.00" min="1" max="5" />
-    <ns2:statistics views="6928" />
+    <ns2:starRating count="196" average="5.00" min="1" max="5" />
+    <ns2:statistics views="7656" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1869,8 +2284,8 @@ https://www.ncbi.nlm.nih.gov/books/NBK470460/
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 #嘴唇乾 #柏格醫生 #嘴角裂開 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝</ns2:description>
    <ns2:community>
-    <ns2:starRating count="136" average="5.00" min="1" max="5" />
-    <ns2:statistics views="8288" />
+    <ns2:starRating count="148" average="5.00" min="1" max="5" />
+    <ns2:statistics views="9346" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -1933,8 +2348,8 @@ https://www.ncbi.nlm.nih.gov/books/NBK470460/
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 #痔瘡 #柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝</ns2:description>
    <ns2:community>
-    <ns2:starRating count="73" average="5.00" min="1" max="5" />
-    <ns2:statistics views="2534" />
+    <ns2:starRating count="76" average="5.00" min="1" max="5" />
+    <ns2:statistics views="2754" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2055,8 +2470,8 @@ https://thisisyourdailydose.com/
 14:44 That's not my car...
 14:57 End shot</ns2:description>
    <ns2:community>
-    <ns2:starRating count="17767" average="5.00" min="1" max="5" />
-    <ns2:statistics views="871835" />
+    <ns2:starRating count="19030" average="5.00" min="1" max="5" />
+    <ns2:statistics views="976581" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2077,8 +2492,8 @@ https://thisisyourdailydose.com/
    <ns2:thumbnail url="https://i1.ytimg.com/vi/lH4EOcF4ygI/hqdefault.jpg" width="480" height="360" />
    <ns2:description>Your voice is indistinguishable from how other people see you, but your relationship with it is far from obvious. Rébecca Kleinberger studies how we use and understand our voices and the voices of others. She explains why you may not like the sound of your own voice on recordings, the differences between your outward, inward and inner voices -- and the extraordinary things you communicate without being aware of it.</ns2:description>
    <ns2:community>
-    <ns2:starRating count="533" average="5.00" min="1" max="5" />
-    <ns2:statistics views="19177" />
+    <ns2:starRating count="551" average="5.00" min="1" max="5" />
+    <ns2:statistics views="20339" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2106,7 +2521,7 @@ Instagram: https://instagram.com/danbarbera1
 TikTok: https://tiktok.com/@macrumors
 Dan's YouTube Channel: https://youtube.com/danbarbera1
 
-🎙️ Follow The MacRumors Show Podcast: https://youtube.com/@themacrumorsshow
+🎙️ Follow The MacRumors Show Podcast: https://youtube.com/@TheMacRumorsShow
 
 ⏱️ CHAPTERS
 00:00 Intro
@@ -2138,8 +2553,8 @@ Welcome to MacRumors, your ultimate destination for in-depth and insightful Mac 
 
 Subscribe now and join our community of Mac enthusiasts!</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1246" average="5.00" min="1" max="5" />
-    <ns2:statistics views="99597" />
+    <ns2:starRating count="1337" average="5.00" min="1" max="5" />
+    <ns2:statistics views="108590" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2160,8 +2575,8 @@ Subscribe now and join our community of Mac enthusiasts!</ns2:description>
    <ns2:thumbnail url="https://i3.ytimg.com/vi/rFTs_5KgLEQ/hqdefault.jpg" width="480" height="360" />
    <ns2:description>yup, that’s me. you’re probably wondering how I got into this situation…</ns2:description>
    <ns2:community>
-    <ns2:starRating count="572" average="5.00" min="1" max="5" />
-    <ns2:statistics views="41303" />
+    <ns2:starRating count="598" average="5.00" min="1" max="5" />
+    <ns2:statistics views="45722" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2247,8 +2662,8 @@ https://hubs.ly/H0_cR2l0
 *AI NOTICE:* 
 We do not consent to this video being used to train, adjust or generate AI models, images, animations, or anything of the like.</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1357" average="5.00" min="1" max="5" />
-    <ns2:statistics views="40439" />
+    <ns2:starRating count="1617" average="5.00" min="1" max="5" />
+    <ns2:statistics views="54504" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2296,8 +2711,8 @@ True飯  官方FB👉🏽  / truefun2023
 
 #館長 #館長直播 #完整直播</ns2:description>
    <ns2:community>
-    <ns2:starRating count="3117" average="5.00" min="1" max="5" />
-    <ns2:statistics views="136430" />
+    <ns2:starRating count="3124" average="5.00" min="1" max="5" />
+    <ns2:statistics views="137266" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2339,8 +2754,8 @@ TED videos may be used for non-commercial purposes under a Creative Commons Lice
 
 #TED #TEDTalks #Democracy</ns2:description>
    <ns2:community>
-    <ns2:starRating count="167" average="5.00" min="1" max="5" />
-    <ns2:statistics views="46123" />
+    <ns2:starRating count="177" average="5.00" min="1" max="5" />
+    <ns2:statistics views="48834" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2374,8 +2789,8 @@ Outro: Asuka Sakai ft. Lori Fine - Forward Motion [Alpine Racer 3 music]
 
 #overwatch #froggerow</ns2:description>
    <ns2:community>
-    <ns2:starRating count="2964" average="5.00" min="1" max="5" />
-    <ns2:statistics views="80695" />
+    <ns2:starRating count="3627" average="5.00" min="1" max="5" />
+    <ns2:statistics views="110058" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2396,8 +2811,8 @@ Outro: Asuka Sakai ft. Lori Fine - Forward Motion [Alpine Racer 3 music]
    <ns2:thumbnail url="https://i2.ytimg.com/vi/IE_WxnEOhy0/hqdefault.jpg" width="480" height="360" />
    <ns2:description />
    <ns2:community>
-    <ns2:starRating count="37538" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1352554" />
+    <ns2:starRating count="40497" average="5.00" min="1" max="5" />
+    <ns2:statistics views="1466678" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2439,8 +2854,8 @@ Subscribe to The Vergecast on YouTube, new episodes on Tuesday and Friday: https
 
 If you buy something from a Verge link, Vox Media may receive a commission without exerting any influence on editorial content. For more information about our ethics policy, visit: https://bit.ly/3ZWTlLs</ns2:description>
    <ns2:community>
-    <ns2:starRating count="142" average="5.00" min="1" max="5" />
-    <ns2:statistics views="3881" />
+    <ns2:starRating count="148" average="5.00" min="1" max="5" />
+    <ns2:statistics views="4173" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2466,8 +2881,8 @@ If you buy something from a Verge link, Vox Media may receive a commission witho
 公众号：honor22
 感谢大家的支持~~~爱你们</ns2:description>
    <ns2:community>
-    <ns2:starRating count="3952" average="5.00" min="1" max="5" />
-    <ns2:statistics views="126923" />
+    <ns2:starRating count="3982" average="5.00" min="1" max="5" />
+    <ns2:statistics views="129233" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2503,8 +2918,8 @@ Spotify: https://open.spotify.com/artist/4vc953PpH6nsZ46xfDKF28?si=L6z5WMKSQAayP
 💽 众籌樂樂拍MV｜Funds for Lele to shoot more MVs
 Paypal：https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=LLXE38H9TQDX4&amp;source=url</ns2:description>
    <ns2:community>
-    <ns2:starRating count="911" average="5.00" min="1" max="5" />
-    <ns2:statistics views="19824" />
+    <ns2:starRating count="927" average="5.00" min="1" max="5" />
+    <ns2:statistics views="20275" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2547,7 +2962,7 @@ Snapchat: https://www.snapchat.com/p/be55f780-7701-4eb1-8f88-61ebef171af6/310521
 E-mail: UrAvgConsumer@gmail.com</ns2:description>
    <ns2:community>
     <ns2:starRating count="0" average="0.00" min="1" max="5" />
-    <ns2:statistics views="39899" />
+    <ns2:statistics views="43699" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2571,7 +2986,7 @@ E-mail: UrAvgConsumer@gmail.com</ns2:description>
 手打ちパスタイタリアの郷土料理堪能できますケーキとイタリア料理ミーオ ケーキ⇨@mio_icing 大阪市福島区鷺州2-12-1 ケーキ販売火〜日15:00〜23:00</ns2:description>
    <ns2:community>
     <ns2:starRating count="3" average="5.00" min="1" max="5" />
-    <ns2:statistics views="133" />
+    <ns2:statistics views="141" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2594,8 +3009,8 @@ E-mail: UrAvgConsumer@gmail.com</ns2:description>
 从独立游戏、RPG、动作冒险，到最佳第三方、最佳独占和2027最期待作品，看看大家通过投票选出了哪些年度最佳！ 感谢所有参与的朋友们，也欢迎大家在评论区聊聊：今年你心目中各类别的年度最佳是哪款？你最想推荐哪个给大家？ 
 游戏好不好玩，别人说的不算，自己玩的开心才最重要！</ns2:description>
    <ns2:community>
-    <ns2:starRating count="190" average="5.00" min="1" max="5" />
-    <ns2:statistics views="25886" />
+    <ns2:starRating count="194" average="5.00" min="1" max="5" />
+    <ns2:statistics views="26714" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2626,7 +3041,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="5" average="5.00" min="1" max="5" />
-    <ns2:statistics views="202" />
+    <ns2:statistics views="209" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2673,8 +3088,8 @@ True飯  官方FB👉🏽  / truefun2023
 
 #館長 #館長直播 #完整直播</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1637" average="5.00" min="1" max="5" />
-    <ns2:statistics views="33982" />
+    <ns2:starRating count="1649" average="5.00" min="1" max="5" />
+    <ns2:statistics views="34388" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2688,7 +3103,7 @@ True飯  官方FB👉🏽  / truefun2023
    <ns0:uri>https://www.youtube.com/channel/UCHNDk7584Q5g7RQCAFj7RFA</ns0:uri>
   </ns0:author>
   <ns0:published>2026-12-29T12:00:37+00:00</ns0:published>
-  <ns0:updated>2026-12-29T12:00:38+00:00</ns0:updated>
+  <ns0:updated>2026-12-30T19:56:32+00:00</ns0:updated>
   <ns2:group>
    <ns2:title>有些人，只適合遠離！#人際關係 #關係邊界 #遠離消耗 #識人智慧 #松明</ns2:title>
    <ns2:content url="https://www.youtube.com/v/FasGm9vawv4?version=3" type="application/x-shockwave-flash" width="640" height="390" />
@@ -2804,8 +3219,8 @@ https://www.youtube.com/channel/UCHNDk7584Q5g7RQCAFj7RFA/join
 #積極情緒 #煩惱 #トニージャン　＃マインドハッカー　＃マインドハック
 #情緒  #情感 #職場  #失眠 #佔有 #煩惱</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1555" average="5.00" min="1" max="5" />
-    <ns2:statistics views="47725" />
+    <ns2:starRating count="1623" average="5.00" min="1" max="5" />
+    <ns2:statistics views="49962" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2847,8 +3262,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="320" average="5.00" min="1" max="5" />
-    <ns2:statistics views="59218" />
+    <ns2:starRating count="329" average="5.00" min="1" max="5" />
+    <ns2:statistics views="62646" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2862,7 +3277,7 @@ BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:descripti
    <ns0:uri>https://www.youtube.com/channel/UCBKDRq35-L8xev4O7ZqBeLg</ns0:uri>
   </ns0:author>
   <ns0:published>2026-12-29T12:00:19+00:00</ns0:published>
-  <ns0:updated>2026-12-30T18:35:59+00:00</ns0:updated>
+  <ns0:updated>2026-12-31T00:10:27+00:00</ns0:updated>
   <ns2:group>
    <ns2:title>百元命案，我们究竟该如何看待性产业？｜李银河｜潘绥铭｜黄盈盈｜王局拍案20261229</ns2:title>
    <ns2:content url="https://www.youtube.com/v/IKyNkmU8Kcw?version=3" type="application/x-shockwave-flash" width="640" height="390" />
@@ -2928,8 +3343,8 @@ Patreon 会员加入链接：https://www.patreon.com/join/8734589
 【苹果书店购买链接】 https://books.apple.com/us/book/%E7%8E%8B%E5%BF%97%E5%AE%89%E8%B0%88%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%AC%AC%E4%BA%8C%E5%8D%B7/id6739830450
 【亚马逊电子书购买链接】 https://www.amazon.co.jp/%E7%8E%8B%E5%BF%97%E5%AE%89%E8%B0%88%E6%B2%BB%E5%9B%BD%E7%90%86%E6%94%BF%E7%AC%AC%E4%BA%8C%E5%8D%B7-Traditional-Chinese-%E5%BF%97%E5%AE%89-%E7%8E%8B-ebook/dp/B0DRJ8R48M</ns2:description>
    <ns2:community>
-    <ns2:starRating count="4735" average="5.00" min="1" max="5" />
-    <ns2:statistics views="771232" />
+    <ns2:starRating count="4783" average="5.00" min="1" max="5" />
+    <ns2:statistics views="788552" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -2953,7 +3368,7 @@ Patreon 会员加入链接：https://www.patreon.com/join/8734589
 #閱讀 #樊登读书</ns2:description>
    <ns2:community>
     <ns2:starRating count="22" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1077" />
+    <ns2:statistics views="1137" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3000,8 +3415,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1798" average="5.00" min="1" max="5" />
-    <ns2:statistics views="441462" />
+    <ns2:starRating count="1864" average="5.00" min="1" max="5" />
+    <ns2:statistics views="460683" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3032,7 +3447,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="2" average="5.00" min="1" max="5" />
-    <ns2:statistics views="261" />
+    <ns2:statistics views="264" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3094,8 +3509,8 @@ https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
 
 ※貼心提醒：留言請保持禮貌運動、理性討論，違反社群規範或人身攻擊可能會遭檢舉</ns2:description>
    <ns2:community>
-    <ns2:starRating count="100" average="5.00" min="1" max="5" />
-    <ns2:statistics views="9573" />
+    <ns2:starRating count="102" average="5.00" min="1" max="5" />
+    <ns2:statistics views="10249" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3124,8 +3539,8 @@ https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
 那这次我们将带着这些疑问，前切尔诺贝利核禁区，
 看看那里的现状到底怎么样？话不多说一起出发吧！</ns2:description>
    <ns2:community>
-    <ns2:starRating count="6347" average="5.00" min="1" max="5" />
-    <ns2:statistics views="924609" />
+    <ns2:starRating count="6484" average="5.00" min="1" max="5" />
+    <ns2:statistics views="958416" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3153,8 +3568,8 @@ Bilibili: https://space.bilibili.com/471303350
 
 #數碼 #筆記本電腦 #靈動島 #電腦知識</ns2:description>
    <ns2:community>
-    <ns2:starRating count="276" average="5.00" min="1" max="5" />
-    <ns2:statistics views="11803" />
+    <ns2:starRating count="279" average="5.00" min="1" max="5" />
+    <ns2:statistics views="12189" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3176,7 +3591,7 @@ Bilibili: https://space.bilibili.com/471303350
    <ns2:description />
    <ns2:community>
     <ns2:starRating count="135" average="5.00" min="1" max="5" />
-    <ns2:statistics views="12637" />
+    <ns2:statistics views="12880" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3205,8 +3620,8 @@ BBC News 中文 Facebook - https://www.facebook.com/bbcchinese
 BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="101" average="5.00" min="1" max="5" />
-    <ns2:statistics views="12868" />
+    <ns2:starRating count="102" average="5.00" min="1" max="5" />
+    <ns2:statistics views="12999" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3235,8 +3650,8 @@ https://www.youtube.com/@MediaStorm_en
 🛍️ 影视飓风 StormCrew 秋冬新品已上线（T 恤、卫衣、外套和手机配件）
      全球发货，首单9折！→ https://stormcrew.store/</ns2:description>
    <ns2:community>
-    <ns2:starRating count="2449" average="5.00" min="1" max="5" />
-    <ns2:statistics views="255885" />
+    <ns2:starRating count="2476" average="5.00" min="1" max="5" />
+    <ns2:statistics views="262425" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3258,8 +3673,8 @@ https://www.youtube.com/@MediaStorm_en
    <ns2:description>不懂一行代码，靠 AI 就能给电视去广告、复活老 Kindle、把 AirPods 变成鼠标，甚至硬给 iPad 装了 macOS？
 折腾完一圈才发现，现在的「大破解时代」，离谱到连厂商都坐不住了...</ns2:description>
    <ns2:community>
-    <ns2:starRating count="658" average="5.00" min="1" max="5" />
-    <ns2:statistics views="44482" />
+    <ns2:starRating count="680" average="5.00" min="1" max="5" />
+    <ns2:statistics views="45994" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3280,8 +3695,8 @@ https://www.youtube.com/@MediaStorm_en
    <ns2:thumbnail url="https://i2.ytimg.com/vi/Iy2PDgK_BI0/hqdefault.jpg" width="480" height="360" />
    <ns2:description />
    <ns2:community>
-    <ns2:starRating count="238" average="5.00" min="1" max="5" />
-    <ns2:statistics views="11971" />
+    <ns2:starRating count="240" average="5.00" min="1" max="5" />
+    <ns2:statistics views="12068" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3307,8 +3722,8 @@ https://www.youtube.com/@MediaStorm_en
 公众号：honor22
 感谢大家的支持~~~爱你们</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1957" average="5.00" min="1" max="5" />
-    <ns2:statistics views="53277" />
+    <ns2:starRating count="2005" average="5.00" min="1" max="5" />
+    <ns2:statistics views="54624" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3356,8 +3771,8 @@ True飯  官方FB👉🏽  / truefun2023
 
 #館長 #館長直播 #完整直播</ns2:description>
    <ns2:community>
-    <ns2:starRating count="432" average="5.00" min="1" max="5" />
-    <ns2:statistics views="24871" />
+    <ns2:starRating count="436" average="5.00" min="1" max="5" />
+    <ns2:statistics views="25119" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3383,8 +3798,8 @@ True飯  官方FB👉🏽  / truefun2023
 公众号：honor22
 感谢大家的支持~~~爱你们</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1218" average="5.00" min="1" max="5" />
-    <ns2:statistics views="39766" />
+    <ns2:starRating count="1243" average="5.00" min="1" max="5" />
+    <ns2:statistics views="41117" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3416,7 +3831,7 @@ BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
     <ns2:starRating count="46" average="5.00" min="1" max="5" />
-    <ns2:statistics views="2962" />
+    <ns2:statistics views="3049" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3447,7 +3862,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="3" average="5.00" min="1" max="5" />
-    <ns2:statistics views="388" />
+    <ns2:statistics views="411" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3477,7 +3892,7 @@ BBC News 中文 Twitter - https://twitter.com/bbcchinese
 BBC News 中文 Instagram - https://www.instagram.com/bbcchinese/</ns2:description>
    <ns2:community>
     <ns2:starRating count="122" average="5.00" min="1" max="5" />
-    <ns2:statistics views="14393" />
+    <ns2:statistics views="14462" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3508,7 +3923,7 @@ https://lin.ee/VFYRknp
 https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
    <ns2:community>
     <ns2:starRating count="14" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1205" />
+    <ns2:statistics views="1214" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3613,8 +4028,8 @@ ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 #柏格醫生 #減肥 #斷食減肥 #快速減肥 #不飢餓減肥#脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝 #dr berg</ns2:description>
    <ns2:community>
-    <ns2:starRating count="109" average="5.00" min="1" max="5" />
-    <ns2:statistics views="7345" />
+    <ns2:starRating count="111" average="5.00" min="1" max="5" />
+    <ns2:statistics views="7514" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3679,8 +4094,8 @@ https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0118652
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 # 減肥 #生酮飲食 #斷食 #柏格醫生中文 #柏格醫生 #胰島素 #肝功能</ns2:description>
    <ns2:community>
-    <ns2:starRating count="67" average="5.00" min="1" max="5" />
-    <ns2:statistics views="2957" />
+    <ns2:starRating count="66" average="5.00" min="1" max="5" />
+    <ns2:statistics views="3019" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3760,8 +4175,8 @@ ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
 柏格醫生￼（Dr Eric Berg）1988年從帕爾默脊骨學院（Palmer College of Chiropractic ）獲得脊骨醫學學位。 「Doctor」 或「DR」, 醫生僅指那個學位。 柏格醫生視頻僅供參考，不應用於自我診斷，也不能替代醫學檢查、治癒、治療、診斷、處方或建議。 本視頻不會在柏格醫生和觀眾之間建立醫患關係。 在您先諮詢醫生並獲得醫學檢查、診斷和建議之前，您不應該對健康習慣或飲食進行任何更改。 如果您醫療狀況有任何疑問，請務必諮詢醫生或其他合格的醫療服務提供者。 您從本視頻或網站得到的建議、治療過程、診斷或任何其他信息、服務或產品等，The Health＆Wellness、Berg Nutritionals公司和艾瑞克柏格醫生概不負法律責任。
 #鈣 #高鈣食物 #柏格醫生 #減肥 #脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝</ns2:description>
    <ns2:community>
-    <ns2:starRating count="97" average="5.00" min="1" max="5" />
-    <ns2:statistics views="3639" />
+    <ns2:starRating count="96" average="5.00" min="1" max="5" />
+    <ns2:statistics views="3685" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3864,8 +4279,8 @@ ABOUT DR. BERG: https://www.drberg.com/dr-eric-berg/bio
 #柏格醫生 #減肥 #斷食減肥 #快速減肥 #不飢餓減肥#脂肪 #胰島素阻抗 #燃燒脂肪 #生酮飲食 #間歇性斷食 #斷食 #柏格醫生中文 #胰島素 #肝功能 #新陳代謝 #膽結石 #腎結石 #腹部減肥 #糖尿病 #高血糖 #自然療法 #養生 #無糖 #低碳水 #高脂肪 #低脂肪 #代謝緩慢 #快速減肥 #健康減肥 #腹部脂肪 #高血壓 #高膽固醇 #膽固醇 #肝硬化 #脂肪肝 #dr berg
 間歇性斷食、168斷食、不吃早餐、保肝秘訣、脂肪肝改善、生酮飲食、低碳飲食、柏格醫生、Dr Berg 中文、護肝食物、肝功能提升、早餐習慣、自噬作用、酮體能量、高胰島素危害、減重方法、瘦身飲食、健康養生、血糖控制、內臟脂肪、肝纖維化、早飯不吃好處、</ns2:description>
    <ns2:community>
-    <ns2:starRating count="124" average="5.00" min="1" max="5" />
-    <ns2:statistics views="6401" />
+    <ns2:starRating count="128" average="5.00" min="1" max="5" />
+    <ns2:statistics views="6474" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3926,7 +4341,7 @@ Welcome to MacRumors, your ultimate destination for in-depth and insightful Mac 
 Subscribe now and join our community of Mac enthusiasts!</ns2:description>
    <ns2:community>
     <ns2:starRating count="116" average="5.00" min="1" max="5" />
-    <ns2:statistics views="10318" />
+    <ns2:statistics views="10462" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3962,7 +4377,7 @@ Features shown:
 Todoist is free to use. Sign up here: https://todoist.com</ns2:description>
    <ns2:community>
     <ns2:starRating count="50" average="5.00" min="1" max="5" />
-    <ns2:statistics views="1762" />
+    <ns2:statistics views="1808" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -3983,8 +4398,8 @@ Todoist is free to use. Sign up here: https://todoist.com</ns2:description>
    <ns2:thumbnail url="https://i2.ytimg.com/vi/1mWK9tYXtUE/hqdefault.jpg" width="480" height="360" />
    <ns2:description>With her signature wit and wisdom, Emily Levine meets her ultimate challenge as a comedian/philosopher: she makes dying funny. In this personal talk, she takes us on her journey to make friends with reality -- and peace with death. Life is an enormous gift, Levine says: "You enrich it as best you can, and then you give it back."</ns2:description>
    <ns2:community>
-    <ns2:starRating count="6545" average="5.00" min="1" max="5" />
-    <ns2:statistics views="137636" />
+    <ns2:starRating count="6805" average="5.00" min="1" max="5" />
+    <ns2:statistics views="143420" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -4032,8 +4447,8 @@ True飯  官方FB👉🏽  / truefun2023
 
 #館長 #館長直播 #完整直播</ns2:description>
    <ns2:community>
-    <ns2:starRating count="1640" average="5.00" min="1" max="5" />
-    <ns2:statistics views="73533" />
+    <ns2:starRating count="1642" average="5.00" min="1" max="5" />
+    <ns2:statistics views="73753" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -4059,8 +4474,8 @@ True飯  官方FB👉🏽  / truefun2023
 公众号：honor22
 感谢大家的支持~~~爱你们</ns2:description>
    <ns2:community>
-    <ns2:starRating count="3322" average="5.00" min="1" max="5" />
-    <ns2:statistics views="99681" />
+    <ns2:starRating count="3335" average="5.00" min="1" max="5" />
+    <ns2:statistics views="100467" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -4094,8 +4509,8 @@ Outro: Asuka Sakai ft. Lori Fine - Forward Motion [Alpine Racer 3 music]
 
 #overwatch #froggerow</ns2:description>
    <ns2:community>
-    <ns2:starRating count="2660" average="5.00" min="1" max="5" />
-    <ns2:statistics views="48590" />
+    <ns2:starRating count="2707" average="5.00" min="1" max="5" />
+    <ns2:statistics views="49780" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -4138,8 +4553,8 @@ TED videos may be used for non-commercial purposes under a Creative Commons Lice
 
 #TED #TEDTalks #ClimateChange</ns2:description>
    <ns2:community>
-    <ns2:starRating count="316" average="5.00" min="1" max="5" />
-    <ns2:statistics views="70523" />
+    <ns2:starRating count="320" average="5.00" min="1" max="5" />
+    <ns2:statistics views="72667" />
    </ns2:community>
   </ns2:group>
  </ns0:entry><ns0:entry>
@@ -4182,301 +4597,7 @@ Subscribe to The Vergecast on YouTube, new episodes on Tuesday and Friday: https
 If you buy something from a Verge link, Vox Media may receive a commission without exerting any influence on editorial content. For more information about our ethics policy, visit: https://bit.ly/3ZWTlLs</ns2:description>
    <ns2:community>
     <ns2:starRating count="60" average="5.00" min="1" max="5" />
-    <ns2:statistics views="5497" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:TuB6rSs5Rd4</ns0:id>
-  <ns1:videoId>TuB6rSs5Rd4</ns1:videoId>
-  <ns1:channelId>UCddiUEpeqJcYeBxX1IVBKvQ</ns1:channelId>
-  <ns0:title>[The Verge]We went to the first ever microdrama festival</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/shorts/TuB6rSs5Rd4" />
-  <ns0:author>
-   <ns0:name>The Verge</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UCddiUEpeqJcYeBxX1IVBKvQ</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T15:00:04+00:00</ns0:published>
-  <ns0:updated>2026-12-28T15:10:07+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>We went to the first ever microdrama festival</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/TuB6rSs5Rd4?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i1.ytimg.com/vi/TuB6rSs5Rd4/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>We went to the first ever microdrama festival earlier this year to ask how foldables could change the way we watch vertical videos. Here’s what we found. Watch the full video on YouTube.
-
-Subscribe: http://goo.gl/G5RXGs
-Like The Verge on Facebook: https://goo.gl/2P1aGc
-Follow on Twitter: https://goo.gl/XTWX61
-Follow on Instagram: https://goo.gl/7ZeLv
-
-Watch The Vergecast on YouTube: https://bit.ly/40RFRkg
-The Vergecast Podcast: https://bit.ly/3WQDexZ
-Decoder with Nilay Patel: http://apple.co/3v29nDc 
-More about our podcasts: https://www.theverge.com/podcasts
-
-Read More: http://www.theverge.com
-Community guidelines: http://bit.ly/2D0hlAv
-Wallpapers from The Verge: https://bit.ly/2xQXYJr
-Shop our Verge merch store here: https://bit.ly/4kPCmEc
-
-Subscribe to The Verge: https://bit.ly/3FT6n5S 
-
-Subscribe to The Vergecast on YouTube, new episodes on Tuesday and Friday: https://bit.ly/3I6nJtz
-
-If you buy something from a Verge link, Vox Media may receive a commission without exerting any influence on editorial content. For more information about our ethics policy, visit: https://bit.ly/3ZWTlLs</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="33" average="5.00" min="1" max="5" />
-    <ns2:statistics views="2547" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:kYyoqIViXUA</ns0:id>
-  <ns1:videoId>kYyoqIViXUA</ns1:videoId>
-  <ns1:channelId>UCi2GvcaxZCN-61a0co8Smnw</ns1:channelId>
-  <ns0:title>[館長惡名昭彰]【館長直播完整版】2026/12/28  星期一 魂類遊戲打不過就退費  川普說台灣是中國的 你民進黨不幹死他?</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=kYyoqIViXUA" />
-  <ns0:author>
-   <ns0:name>館長惡名昭彰</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UCi2GvcaxZCN-61a0co8Smnw</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T14:58:34+00:00</ns0:published>
-  <ns0:updated>2026-12-30T18:57:46+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>【館長直播完整版】2026/12/28  星期一 魂類遊戲打不過就退費  川普說台灣是中國的 你民進黨不幹死他?</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/kYyoqIViXUA?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i4.ytimg.com/vi/kYyoqIViXUA/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>🆕NEW ARRIVAL｜✦厚磅棉、空氣棉，給你滿滿的冬日保暖✦12月服飾新品登場👉https://utm.to/9x7mne
-🏴‍☠️12/1-12/31無惡不動｜現貨滿$1,212免運，滿$3,000送NOTORIOUS織花折疊保溫袋👉https://utm.to/9x7mnh
-🎮PS5這邊抽得到｜12月單筆滿$3,000，到FB活動貼文留言抽PS5、Dyson吹風機等好禮👉https://utm.to/9x7mns
-🛒服飾滿額9折｜運動休閒服飾系列，滿$1,212直接享9折👉https://utm.to/9x7mnn
-🥶冬季保暖｜保暖鋪棉、防水涼感、機能防曬外套等，全館外套全都單件85折👉https://utm.to/9x7mnl
-🔥保健三件組$1,350起｜魚油1件＋同款指定保健品2件，15款組合任你挑👉https://utm.to/9x7mng
-🧦襪款多雙優惠｜指定襪款任選3雙$240起、6雙$420起👉https://utm.to/9x7mnd
-🚿三合一沐浴露｜洗頭、洗臉、洗澡一瓶搞定，2入$473、3入$672、4入$846👉https://utm.to/9x7mnp
-🛵安全帽清潔｜梨子鈴蘭香清潔慕斯，3入只要$400👉https://utm.to/9x7mnq
-
-🔻🔻🔻🔻🔻🔻🔻🔻🔻🔻🔻🔻
-館長陳之漢 官方IG👉🏽  / power3067830678  
-館長陳之漢 飆捍FB👉🏽https://www.facebook.com/profile.php?...
-館長陳之漢 Podcast👉🏽https://open.firstory.me/user/power30678
-惡名昭彰 官方網站👉🏽https://www.notorious-2019.com/
-會員制度與規章👉🏽https://www.notorious-2019.com/size_c...
-惡名昭彰 官方Line👉🏽https://lin.ee/yKmjHZQ
-惡名昭彰 官方IG👉🏽  / notorious_taiwan  
-惡名昭彰 官方FB👉🏽  / notorious.taiwan  
-True飯  官方LINE👉🏽https://lin.ee/sPaW15Y
-True飯  官方IG👉🏽  / truefun_tw  
-True飯  官方FB👉🏽  / truefun2023  
-成吉思汗健身俱樂部 官方FB👉🏽  / mmagym.tw  
-🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺
-💗加入頻道會員享有徽章/特殊貼圖符號💗
-🙋🏻‍♀️社群按讚搶先看獲取最新消息🙋🏻
-
-#館長 #館長直播 #完整直播</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="1945" average="5.00" min="1" max="5" />
-    <ns2:statistics views="103959" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:JEWV7t4jnww</ns0:id>
-  <ns1:videoId>JEWV7t4jnww</ns1:videoId>
-  <ns1:channelId>UC_9AeV5Riy9AsIJZEsnsCDw</ns1:channelId>
-  <ns0:title>[箭厂ArrowFactory Doc]US strikes Cuba as diplomatic ties collapse</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/shorts/JEWV7t4jnww" />
-  <ns0:author>
-   <ns0:name>箭厂ArrowFactory Doc</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UC_9AeV5Riy9AsIJZEsnsCDw</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T14:13:52+00:00</ns0:published>
-  <ns0:updated>2026-12-29T08:45:21+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>US strikes Cuba as diplomatic ties collapse</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/JEWV7t4jnww?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i3.ytimg.com/vi/JEWV7t4jnww/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>US President Donald Trump announced that American forces had launched precision strikes on Cuba.
-
-According to Trump, US warplanes dropped 32 precision-guided bombs, destroying what he described as all of Cuba’s offensive weapons.
-
-Cuba’s foreign minister subsequently announced the country’s decision to sever diplomatic relations with Washington.
-
-#BreakingNews #Cuba #Trump #WorldNews</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="1" average="5.00" min="1" max="5" />
-    <ns2:statistics views="162" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:3gb7G-JiBUQ</ns0:id>
-  <ns1:videoId>3gb7G-JiBUQ</ns1:videoId>
-  <ns1:channelId>UC1SoWqy3HPfvE1nt89iV10Q</ns1:channelId>
-  <ns0:title>[Zushi Ai COS]《威海布魯威斯號落地簽，痞幼來了也得拍！》｜來到威海布魯威斯號，這片海景與沉船實在太有氛圍，隨手取景都像電影大片！#威海 #布魯威斯號 #威海約拍 #氛圍感 #旅行攝影</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/shorts/3gb7G-JiBUQ" />
-  <ns0:author>
-   <ns0:name>Zushi Ai COS</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T12:45:09+00:00</ns0:published>
-  <ns0:updated>2026-12-28T12:45:09+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>《威海布魯威斯號落地簽，痞幼來了也得拍！》｜來到威海布魯威斯號，這片海景與沉船實在太有氛圍，隨手取景都像電影大片！#威海 #布魯威斯號 #威海約拍 #氛圍感 #旅行攝影</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/3gb7G-JiBUQ?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i4.ytimg.com/vi/3gb7G-JiBUQ/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>發現喜歡的好物不用到處找✨
-店內整理了不少精選商品，喜歡的朋友可以慢慢挑選～🤍
-🛍️ Shopee蝦皮賣場：shopee.tw/eric3452083
-
-有任何問題都歡迎留言詢問💬
-也可以加入 LINE 與我們聯繫👇
-https://lin.ee/VFYRknp
-
-成為這個頻道的會員並獲得福利：
-https://www.youtube.com/channel/UC1SoWqy3HPfvE1nt89iV10Q/join</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="4" average="5.00" min="1" max="5" />
-    <ns2:statistics views="232" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:G7ysv4x4hlg</ns0:id>
-  <ns1:videoId>G7ysv4x4hlg</ns1:videoId>
-  <ns1:channelId>UC2tQpW0dPiyWPebwBSksJ_g</ns1:channelId>
-  <ns0:title>[脑洞乌托邦]2026震撼新發現：亞馬遜深處藏著2500年前的驚人古文明！6000多座古建築、科技比瑪雅文明還發達？為何90%的雨林仍是人類禁區？真相超乎你的想像 [She's Xiaowu 小烏]</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=G7ysv4x4hlg" />
-  <ns0:author>
-   <ns0:name>脑洞乌托邦</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UC2tQpW0dPiyWPebwBSksJ_g</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T12:30:33+00:00</ns0:published>
-  <ns0:updated>2026-12-29T07:58:42+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>2026震撼新發現：亞馬遜深處藏著2500年前的驚人古文明！6000多座古建築、科技比瑪雅文明還發達？為何90%的雨林仍是人類禁區？真相超乎你的想像 [She's Xiaowu 小烏]</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/G7ysv4x4hlg?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i4.ytimg.com/vi/G7ysv4x4hlg/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>😚 請訂閱 https://goo.gl/B3gKwP 
-Ⓜ️ 腦洞烏托邦 VIP Membership https://www.youtube.com/channel/UC2tQpW0dPiyWPebwBSksJ_g/join
-♾️ 國內觀眾會員購買渠道 https://afdian.com/a/ndwtb
-00:00 人類禁地
-01:39 詭異的旅程
-05:18 地球上的bug
-15:49 失落之城Z
-21:43 傳說中的黃金國
-24:50 雨林中的金字塔
-27:38 神奇的黑土
-32:39 撒哈拉沙漠的供養
-==================================
-✅ Top 10 Most Watched Videos
-深扒：馬雲突然消失，又突然出現，支付寶變更控制人，這背後究竟意味着什麼？阿里巴巴崛起與墜落的真相 [She's Xiaowu 小烏]
-https://youtu.be/2dP47tZEEZM
-從頂流到階下囚！深扒吳亦凡背後資本，是誰讓他爆火，又讓他瞬間跌落神壇？一口氣看完吳亦凡事件始末 [She's Xiaowu @ndwtb]
-https://youtu.be/gPQjAoqiACc
-信徒超過18億，伊斯蘭教為何會讓全世界感到恐懼？被禁止入內的「神的天房」，裡面究竟有什麼？只有極少數人知道的伊斯蘭教的真相…[She's Xiaowu @ndwtb]
-https://youtu.be/R2CV6EBfqS8
-貧窮的國家，養着全球最富的王！脫衣舞女當王妃，修憲、露臍、給狗封軍銜，泰國王室究竟有多魔幻？為什麼說「十世而亡」的詛咒恐將應驗？ [She's Xiaowu @ndwtb]
-https://youtu.be/5dSHW5y80VU
-500萬粉絲女主播被送監，深扒抖音一哥塌房真相，為何中國帶貨頂流們都逃不過「翻車詛咒」？賣假貨、與對手互撕，內幕震碎三觀…[She's Xiaowu 小烏]
-https://youtu.be/GWfLKh50cUw
-霸屏13年，一檔風靡全國的節目如何毀了無數家庭？16歲少女整容33次，富二代詐騙粉絲，深度揭秘變形記骯髒內幕 [Unsolved Mystery Stories | Xiaowu]
-https://youtu.be/ixHYWNg0WAM
-【小乌说案】知名美食网红被胁迫拍视频？？与一年前失踪女孩巧合撞脸 影片中暗藏的求救信号是真是假？？Kate Yup [脑洞乌托邦 | 小乌 TV]
-https://youtu.be/m7u6ZtIyrM4
-屢次遭封殺，內幕太震驚！曾大膽揭露演藝圈最骯髒潛規則，如今毒舌變啞巴，金星到底得罪了誰？[She's Xiaowu @ndwtb]
-https://youtu.be/v3BhFYRVVNQ
-霍金晚年究竟發現了什麼？為什麼他堅信上帝不存在？臨終遺作揭曉一切答案，預言人類未來，破解宇宙誕生的真相 [She's Xiaowu @ndwtb]
-https://youtu.be/25wj2ZPhmyk
-揚言“國級以下的官員審不了我”！保護傘手眼通天，事件敏感到至今無人敢提！中國最囂張的黑社會老大，四川教父劉漢的崛起與墜落 [She's Xiaowu @ndwtb]
-https://youtu.be/u9avVH0xlf8
-==================================
-🔔 Credit
-John_Stockton_Slow_Drag | Chris Zabriskie | http://chriszabriskie.com/uvp/
-==================================
-Re-production, re-upload, re-broadcast, and distribution of our copyrighted videos are prohibited.
-Copyright © 腦洞烏托邦™️ All Rights Reserved.
-==================================
-歡迎點贊，評論和轉發 💗 💗 💗  
-┊　　┊　　┊　　┊ 
-┊　　┊　　┊　　★ 
-┊　　┊　　☆ 
-┊　　★ 
-☆
-#腦洞烏托邦 # Xiaowu # 小烏 # ndwtb # 驚掉下巴 #未解之謎 #真實事件 #神秘事件 #都市傳說 #歷史懸案 #科學無法解釋 #人類未解之謎 #被隱藏的真相 #真實恐怖事件 #深度解析</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="4296" average="5.00" min="1" max="5" />
-    <ns2:statistics views="521987" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:lGgrtKr8EmA</ns0:id>
-  <ns1:videoId>lGgrtKr8EmA</ns1:videoId>
-  <ns1:channelId>UCvUJ6BwgUGWBHuUd0cv546g</ns1:channelId>
-  <ns0:title>[小宁子 XNZ]花30天为1200公里外的女孩改造了一台代步车</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=lGgrtKr8EmA" />
-  <ns0:author>
-   <ns0:name>小宁子 XNZ</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UCvUJ6BwgUGWBHuUd0cv546g</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T12:24:51+00:00</ns0:published>
-  <ns0:updated>2026-12-29T08:57:52+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>花30天为1200公里外的女孩改造了一台代步车</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/lGgrtKr8EmA?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i1.ytimg.com/vi/lGgrtKr8EmA/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>+++++++++++++++++++++++++
-bilibili@贪玩歌姬小宁子：https://space.bilibili.com/27899754
-douyin@贪玩歌姬小宁子：https://v.douyin.com/iywQKW9X
-小红书@宁宁子：https://www.xiaohongshu.com/user/prof...
-weibo@小宁子：https://weibo.com/2216529910
-Taobao淘宝店铺「贪玩PLAYFULL」：https://kv2gnj94i49gly5xga53uxr91t1w4rq.taobao.com</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="973" average="5.00" min="1" max="5" />
-    <ns2:statistics views="55283" />
-   </ns2:community>
-  </ns2:group>
- </ns0:entry><ns0:entry>
-  <ns0:id>yt:video:M-B_xpwfgb8</ns0:id>
-  <ns1:videoId>M-B_xpwfgb8</ns1:videoId>
-  <ns1:channelId>UCi2GvcaxZCN-61a0co8Smnw</ns1:channelId>
-  <ns0:title>[館長惡名昭彰]【館長精華】現在的黨中央已經完全失控，再多的解釋也無法阻止藍綠合！</ns0:title>
-  <ns0:link rel="alternate" href="https://www.youtube.com/watch?v=M-B_xpwfgb8" />
-  <ns0:author>
-   <ns0:name>館長惡名昭彰</ns0:name>
-   <ns0:uri>https://www.youtube.com/channel/UCi2GvcaxZCN-61a0co8Smnw</ns0:uri>
-  </ns0:author>
-  <ns0:published>2026-12-28T12:01:33+00:00</ns0:published>
-  <ns0:updated>2026-12-28T12:01:34+00:00</ns0:updated>
-  <ns2:group>
-   <ns2:title>【館長精華】現在的黨中央已經完全失控，再多的解釋也無法阻止藍綠合！</ns2:title>
-   <ns2:content url="https://www.youtube.com/v/M-B_xpwfgb8?version=3" type="application/x-shockwave-flash" width="640" height="390" />
-   <ns2:thumbnail url="https://i2.ytimg.com/vi/M-B_xpwfgb8/hqdefault.jpg" width="480" height="360" />
-   <ns2:description>🏴‍☠️12/1-12/31無惡不動｜現貨滿$1,212免運，滿$3,000送NOTORIOUS織花折疊保溫袋👉https://utm.to/9x7mnh
-🎮PS5這邊抽得到｜12月單筆滿$3,000，到FB活動貼文留言抽PS5、Dyson吹風機等好禮👉https://utm.to/9x7mns
-🛒服飾滿額9折｜運動休閒服飾系列，滿$1,212直接享9折👉https://utm.to/9x7mnn
-🥶冬季保暖｜保暖鋪棉、防水涼感、機能防曬外套等，全館外套全都單件85折👉https://utm.to/9x7mnl
-🔥保健三件組$1,350起｜魚油1件＋同款指定保健品2件，15款組合任你挑👉https://utm.to/9x7mng
-🧦襪款多雙優惠｜指定襪款任選3雙$240起、6雙$420起👉https://utm.to/9x7mnd
-🚿三合一沐浴露｜洗頭、洗臉、洗澡一瓶搞定，2入$473、3入$672、4入$846👉https://utm.to/9x7mnp
-🛵安全帽清潔｜梨子鈴蘭香清潔慕斯，3入只要$400👉https://utm.to/9x7mnq
-
-🔻🔻🔻🔻🔻🔻🔻🔻🔻🔻🔻🔻
-館長陳之漢 官方IG👉🏽  / power3067830678  
-館長陳之漢 飆捍FB👉🏽https://www.facebook.com/profile.php?...
-館長陳之漢 Podcast👉🏽https://open.firstory.me/user/power30678
-惡名昭彰 官方網站👉🏽https://www.notorious-2019.com/
-會員制度與規章👉🏽https://www.notorious-2019.com/size_c...
-惡名昭彰 官方Line👉🏽https://lin.ee/yKmjHZQ
-惡名昭彰 官方IG👉🏽  / notorious_taiwan  
-惡名昭彰 官方FB👉🏽  / notorious.taiwan  
-True飯  官方LINE👉🏽https://lin.ee/sPaW15Y
-True飯  官方IG👉🏽  / truefun_tw  
-True飯  官方FB👉🏽  / truefun2023  
-成吉思汗健身俱樂部 官方FB👉🏽  / mmagym.tw  
-🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺🔺
-💗加入頻道會員享有徽章/特殊貼圖符號💗
-🙋🏻‍♀️社群按讚搶先看獲取最新消息🙋🏻
-
-#館長 #館長直播 #完整直播</ns2:description>
-   <ns2:community>
-    <ns2:starRating count="968" average="5.00" min="1" max="5" />
-    <ns2:statistics views="50817" />
+    <ns2:statistics views="5637" />
    </ns2:community>
   </ns2:group>
  </ns0:entry></feed>
